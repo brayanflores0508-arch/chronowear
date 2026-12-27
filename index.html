@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chronowear — Vintage clothing finder</title>
+<meta name="description" content="Estimate the profit on a vintage find and explore Chronowear’s planned clothing alerts.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fcfbf6;color:#142438;font:1rem/1.5 Arial,sans-serif}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:18px}header,footer,section{padding:25px 6vw}a{color:inherit;text-decoration:none}nav{display:flex;gap:30px;align-items:center}a:hover{text-decoration:underline}.brand{display:flex;align-items:center;gap:9px;font-size:1.65rem;font-weight:900;letter-spacing:-1.5px}.brand i{width:31px;height:31px;border:5px solid;border-radius:50%;position:relative}.brand i:after{content:'';position:absolute;inset:2px 3px 8px 9px;border:solid #f44321;border-width:0 0 3px 3px;transform:rotate(-15deg)}header{border-bottom:1px solid #142438}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw;padding-block:4vw}h1,h2,p{margin:0}h1{font-size:clamp(3rem,6.5vw,7.6rem);letter-spacing:-.074em;line-height:.95;margin:26px 0}p{font-size:1.12rem;max-width:43ch;color:#465363}small,label,summary{font-weight:bold}small{font: bold .85rem monospace;letter-spacing:.09em;text-transform:uppercase}small:before{content:"";display:inline-block;width:10px;height:10px;background:#f44321;border-radius:50%;margin-right:9px}.btn{display:inline-block;padding:15px 24px;background:#15273a;color:white;border-radius:50px;font-weight:bold;margin-top:28px}.btn:hover{background:#284c68;text-decoration:none}figure{background:#b8d2f2;margin:0;position:relative;border-radius:18px;overflow:hidden}svg{width:100%;display:block}figcaption{position:absolute;bottom:5%;left:6%;right:6%;background:#fffef9;border:1px solid;border-radius:12px;padding:15px 20px;box-shadow:4px 5px #142438;font-size:clamp(.9rem,1.3vw,1.2rem)}figcaption small{font-size:.76rem}figcaption strong{color:#116445}#estimate{background:#16293d;color:white;display:grid;grid-template-columns:1fr 1fr;gap:5vw;padding-block:6vw}h2{font-size:clamp(2.35rem,4.4vw,5rem);letter-spacing:-.06em;line-height:1.04;margin-bottom:20px}#estimate p{color:#c5d2df}form{display:grid;grid-template-columns:1fr 1fr;gap:20px}input{display:block;width:100%;font:inherit;font-size:1.45rem;padding:10px;border:1px solid #7992aa;background:#233c55;color:white;border-radius:6px;margin-top:5px}output{grid-column:1/-1;border-top:1px solid #7992aa;padding-top:16px;color:#c7f495;font-size:1.55rem;font-weight:bold}#about{padding-block:6vw;display:grid;grid-template-columns:2fr 3fr;gap:5vw}details{border-top:1px solid;padding:20px 0}summary{cursor:pointer;font-size:1.14rem}details p{margin-top:12px;max-width:65ch}footer{border-top:1px solid}footer span{font: .9rem monospace}
+@media(max-width:760px){.hero,#estimate,#about{grid-template-columns:1fr;padding-block:42px;gap:32px}header,footer{padding-block:18px}.brand{font-size:1.32rem}.brand i{transform:scale(.87)}nav a:first-child{display:none}nav{font-size:.9rem}h1{font-size:clamp(3.3rem,12vw,5.3rem)}figcaption{padding:10px 12px}.row{gap:6px}form{gap:15px}footer{flex-wrap:wrap}}
+</style>
+<header><a class="brand" href="#"><i></i>Chronowear</a><nav><a href="#about">How it works</a><a href="#estimate">Profit calculator</a></nav></header>
+<main><section class="hero"><div><small>Vintage finder in development</small><h1>Spot the find.<br>Know the<br>profit.</h1><p>Chronowear will flag vintage pieces that match your watchlist and send a link to your phone. Try the calculator now to see what a flip could earn.</p><a class="btn" href="#estimate">Calculate a flip</a></div>
+<figure>
+<svg viewBox="0 0 560 570" role="img" aria-label="Illustration of a vintage indigo denim jacket with contrast stitching and a red label">
+<defs>
+<pattern id="twill" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#305578"/><path d="M0 0L5 5M-1 4L1 6M4 -1L6 1" stroke="#6585a4" stroke-width="1.6"/></pattern>
+<g id="button"><circle r="7" fill="#d7b682" stroke="#16293d" stroke-width="2"/><circle r="3.8" fill="none" stroke="#987042" stroke-width="1"/></g>
+<g id="half" stroke="#132941" stroke-width="3" stroke-linejoin="round" fill="url(#twill)">
+<path d="M163 100Q120 106 101 166L69 279L57 300L62 315L46 392L112 412L143 327L178 239Z"/>
+<path d="M48 382L117 402L108 433L39 412Z" fill="#234565"/>
+<path d="M105 174L133 140L79 308L94 313L72 386M51 389L110 406M57 404L105 420" stroke="#f1c883" stroke-dasharray="4 3" fill="none" stroke-width="1.7"/>
+<path d="M148 105L232 72L280 99V432H135L143 265L128 199Z"/>
+<path d="M134 205L280 184M136 198L280 177M169 206L182 407M239 193L233 407M198 199L204 407" fill="none" stroke="#e2c48a" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M160 202L245 190L242 260L205 277L162 265Z" fill="#2c506f"/>
+<path d="M160 202L245 190L244 218L205 236L161 228Z"/>
+<path d="M165 207L204 229L239 197M167 234L169 260L205 270L236 256L238 226" stroke="#ffcf86" stroke-width="1.6" fill="none" stroke-dasharray="4 3"/>
+<path d="M148 369L166 301L175 303L158 373Z" fill="#142438"/>
+<path d="M135 400H280V436H134Z" fill="#294b6a"/>
+<path d="M139 406H280M139 429H280" stroke="#f0c881" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M231 68L197 94L220 169L280 127Z" fill="#1b3858"/>
+<path d="M232 79L208 97L225 158L272 126Z" fill="none" stroke="#e8c592" stroke-width="1.7" stroke-dasharray="4 3"/>
+<use href="#button" x="205" y="216"/><use href="#button" x="90" y="411"/>
+</g></defs>
+<g transform="rotate(-8 280 250)" style="filter:drop-shadow(9px 12px 0 #799aba)">
+<path d="M217 86Q280 33 343 86L280 169Z" fill="#132941"/>
+<rect x="255" y="78" width="50" height="23" rx="3" fill="#efd4a2"/>
+<text x="280" y="94" fill="#21344b" font-size="14" font-weight="bold" text-anchor="middle">CW</text>
+<use href="#half"/><use href="#half" transform="translate(560 0) scale(-1 1)"/>
+<path d="M266 133L280 121L294 133V436H266Z" fill="#1e4263" stroke="#102840" stroke-width="3"/>
+<path d="M271 136V431M289 136V431" stroke="#edcc94" stroke-width="1.5" stroke-dasharray="4 3"/>
+<use href="#button" x="280" y="146"/><use href="#button" x="280" y="200"/><use href="#button" x="280" y="254"/><use href="#button" x="280" y="308"/><use href="#button" x="280" y="362"/><use href="#button" x="280" y="418"/>
+<rect x="302" y="224" width="14" height="26" fill="#f44827"/><path d="M306 230h6m-6 5h6m-6 5h6" stroke="white" stroke-width="2"/></g></svg>
+<figcaption><small>Sample alert</small><div class="row"><b>Vintage denim jacket</b><strong>+$28 est.</strong></div><div>$32 asking price · $80 estimated resale</div></figcaption></figure></section>
+<section id="estimate"><div><h2>What would you keep?</h2><p>Enter prices in USD. Include shipping both ways, purchase tax, repairs and fixed fees in other costs. The estimate excludes your time and income tax.</p></div>
+<form onsubmit="return false"><label>Buy price ($)<input required type="number" min="0" step=".01" value="32"></label><label>Resale price ($)<input required type="number" min="0" step=".01" value="80"></label><label>Selling fee (%)<input required type="number" min="0" max="100" step=".01" value="10"></label><label>Other costs ($)<input required type="number" min="0" step=".01" value="12"></label><output aria-live="polite"></output></form></section>
+<section id="about"><h2>How it works</h2><div>
+<details open><summary>What will trigger an alert?</summary><p>Choose a brand, size, maximum price and minimum estimated profit. The planned scanner will check for matches and text you a listing link. You’ll inspect the item and decide whether to buy on the original marketplace.</p></details>
+<details><summary>Which marketplaces will it search?</summary><p>We plan to request read-only access to eBay, Tradera and Bonanza through their official APIs. Coverage depends on each marketplace’s terms and approval requirements. No live feeds or text alerts are active yet.</p></details>
+<details><summary>Where do the numbers come from?</summary><p>The jacket is an example. The calculator uses only the amounts you enter. It subtracts the purchase price, selling fee and other costs from the expected resale price. Actual proceeds may vary.</p></details>
+<details><summary>What happens to my data?</summary><p>Calculations run in your browser. This page does not save or transmit your estimates, request a phone number or connect to marketplace accounts.</p></details>
+</div></section></main><footer><a class="brand" href="#"><i></i>Chronowear</a><span>Independent project · 2026</span></footer>
+<script>
+const form=document.querySelector('form'),out=form.querySelector('output');
+function calculate(){
+const [buy,sale,rate,cost]=Array.from(form.querySelectorAll('input'),x=>x.valueAsNumber);
+const profit=Math.round((sale*(1-rate/100)-buy-cost)*100)/100;
+out.value=!form.checkValidity()||!Number.isFinite(profit)?'Check the four amounts':(profit<0?'Estimated loss  ':'Estimated profit  ')+Math.abs(profit).toLocaleString('en-US',{style:'currency',currency:'USD'});
+}
+form.oninput=calculate;calculate();
+</script></html>
